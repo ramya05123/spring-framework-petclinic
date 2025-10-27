@@ -27,7 +27,7 @@ cd spring-framework-petclinic
 ### With Docker
 ```
 docker run -p 8080:8080 springcommunity/spring-framework-petclinic
-```
+``` ####
 
 You can then access petclinic here: [http://localhost:8080/](http://localhost:8080/)
 
